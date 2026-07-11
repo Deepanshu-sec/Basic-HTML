@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Forms </title>
+</head>
+
+<body>
+    <h1> Login Form </h1>
+    <form action="post">
+        <label>Username:</label>
+        <input type="text" name="Username" placeholder="Enter your username"><br><br>
+        <label>Password:</label>
+        <input type="Password" name="Password" Placeholder="Enter your password" required><br><br>
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Enter your email"><br><br>
+        <label>Country:</label>
+        <input list=“countries” type ="text" name = "Country" placeholder="Enter Country"><br><br>
+                <datalist id=“countries”>
+            <option> India </option>
+            <option> Pakistan </option>
+            <option> Dubai </option>
+            <option> Saudi </option>
+            <option> USA </option>
+        </datalist>
+        <button type="submit">Login</button><br>
+
+    </form>
+</body>
+
+</html>
